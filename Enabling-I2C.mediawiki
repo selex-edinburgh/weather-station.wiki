@@ -3,6 +3,8 @@
 Description of problem
 
 <pre>
+This ERROR message comes up on the python shell when trying to run the module for the Weather Station:
+
 
 </pre>
 
@@ -12,5 +14,10 @@ Description of problem
 To enable the I2C interface start by openning the LxTerminal and from the command line type:
 sudo rapi-config
 
+This will launch the Raspberry Pi Software Configuration Tool. Using the arrows on the keyboard go down to "8 Advanced Options" and press enter. Using the arrows go down to "A7 I2c" and press enter.
+Select "Yes" when it asks you if you would like the ARM I2c interface to be enabled. Then select "OK"
+Select "Yes" when it asks you if you would like the I2c kernel module to be loaded by default.Then select "OK"
+Press the right arrow on the keyboard twice then hit enter to finish enabling the I2c.
+If it asks you to reboot select "Yes" or "Reboot" 
 
 </pre>
