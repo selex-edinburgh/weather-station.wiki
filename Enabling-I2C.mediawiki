@@ -1,26 +1,3 @@
-==Introduction==
-
-Description of problem
-
-<pre>
-This ERROR message comes up on the python shell when trying to run the module for the Weather Station:
-
-
-</pre>
-
-==Solution==
-
-<pre>
-To enable the I2C interface start by openning the LxTerminal and from the command line type:
-sudo rapi-config
-
-This will launch the Raspberry Pi Software Configuration Tool. Using the arrows on the keyboard go down to "8 Advanced Options" and press enter. Using the arrows go down to "A7 I2c" and press enter.
-Select "Yes" when it asks you if you would like the ARM I2c interface to be enabled. Then select "OK"
-Select "Yes" when it asks you if you would like the I2c kernel module to be loaded by default.Then select "OK"
-Press the right arrow on the keyboard twice then hit enter to finish enabling the I2c.
-If it asks you to reboot select "Yes" or "Reboot" 
-
-Instrucitons found here if this did not help:
-http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/
-
-</pre>
+  File "/home/pi/Adafruit_I2C.py", line 36, in __init__
+    busnum if busnum >= 0 else Adafruit_I2C.getPiI2CBusNumber())
+IOError: [Errno 2] No such file or directory
