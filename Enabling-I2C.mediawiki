@@ -1,3 +1,28 @@
-  File "/home/pi/Adafruit_I2C.py", line 36, in __init__
-    busnum if busnum >= 0 else Adafruit_I2C.getPiI2CBusNumber())
+==Introduction==
+
+Description Of Problem  
+
+The Error message below comes up when trying to run a module in python shell:
+<pre>
+File "/home/pi/Adafruit_I2C.py", line 36, in __init__
+busnum if busnum >= 0 else Adafruit_I2C.getPiI2CBusNumber())
 IOError: [Errno 2] No such file or directory
+</pre>
+
+==Solution==
+
+<pre>
+To enable the I2c Interface you have to start by openning the LXTerminal. In the command line type: sudo raspi-config
+Entering this will launch the Raspberry Pi Software Configuration Tool (raspi-config).
+On the raspi-config tool go down to "8 Advanced Options" using the arrows on the keypad and hit enter. 
+Then go down to "A7 I2c" using the down arrow and hit enter.
+It will then ask if you would like the ARM I2c interface to be enabled. Select "Yes"
+Select "Ok" when it says the ARM I2c interface will be enabled after a reboot.
+It will then ask if you would like the I2c kernel module to be loaded by default. Select "Yes"
+Select "Ok" when it says I2c kernel module will now be loaded by default.
+Then press the right arrow twice then press enter to finish.
+Lastly it will ask you if you would like to reboot now. Select "Yes"
+
+The instructions can also be found by following the link below:
+http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/
+</pre>
