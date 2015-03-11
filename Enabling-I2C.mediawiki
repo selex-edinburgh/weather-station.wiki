@@ -20,4 +20,7 @@ Select "Yes" when it asks you if you would like the I2c kernel module to be load
 Press the right arrow on the keyboard twice then hit enter to finish enabling the I2c.
 If it asks you to reboot select "Yes" or "Reboot" 
 
+Instrucitons found here if this did not help:
+http://www.raspberrypi-spy.co.uk/2014/11/enabling-the-i2c-interface-on-the-raspberry-pi/
+
 </pre>
