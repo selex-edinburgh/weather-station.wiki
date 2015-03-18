@@ -3,34 +3,65 @@
 Description: all the parts which should be inside the Pi in the Sky Box
 
 PART #001: 20 Meter Ethernet Cable (CAT5e UTP PATCH CORD code:PALB20BK)
+
 PART #002: 1 Meter Ethernet Cable (CAT5e UTP PATCH CORD code:PALB1BK)
+
 PART #003: USB to MICRO USB cable (USB2-160)
+
 PART #004: DVI – HDMI adaptor
+
 PART #005: K002 Slice of Pi/O (x2)
+
 PART #006: Pi in the Sky USB
+
 PART #007: Pi in the Sky Booklet (x2)
+
 PART #008: USB 2.0 WIRELESS 802.IIN
+
 PART #009: Element 14 Micro SD Card 8GB (x2)
+
 PART #010: USB 2.0 Card Reader
+
 PART #011: LDR (x2)
+
 PART #012: LED (x6)
+
 PART #013: Humidity Sensor (x1)
+
 PART #014: BMP180 chip (Pressure Sensor)
+
 PART #015: ADS1015 12-bit ADC chip
+
 PART #016: 47R resistor (x20)
+
 PART #017: 10K resistor (x20)
+
 PART #018: 220K resistor (x5)
+
 PART #019: Push Button Switch no wire
+
 PART #020: Push Button Switch wired
+
 PART #021: Wires (x20)
+
 PART #022: Breadboard 
+
 PART #023: Raspberry Pi Model B+ 512MB (x2)
+
 PART #024: N25FR Anemometer White
+
 PART #025: Computer Mouse
+
 PART #026: USB AC Adapter
+
 PART #027: N77NF Rain Gauge Spare
+
 PART #028: Wind Direction Sensor
+
 PART #029: HDMI cable
+
 PART #030: TP LINK PoE Adapter Kit (Model No TL-POE200)
+
 PART #031: Standard Computer Keyboard (Model No CS23666
+
 PART #032: Micro USB to data cable
