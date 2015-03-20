@@ -13,12 +13,26 @@ Once you have entered this select finish. It will ask you to reboot, select “Y
 ===Software Install===
 
 Plug the flash drive into the Raspberry Pi. 
+
 Run the LXTerminal
+
 Into the command line type: cp /media.PIINTHESKY/setup-scripts/setup .
+
 Then type: chmod 755 ./setup
+
 Finally type: sudo ./setup
+
 This will run the script. 
+
 Once another command prompt appears in the terminal, reboot the computer.
+
+After the reboot open the LXTerminal. This will allow you to install various programs using  “sudo apt-get 
+
+install…” in the command line.
+
+An example would be to type: 
+“sudo apt-get install matplotlib”  (don’t type the quotations).
+
 
 
 
