@@ -39,9 +39,7 @@ This will run the script.
 
 Once another command prompt appears in the terminal, reboot the computer.
 
-After the reboot open the LXTerminal. This will allow you to install various programs using  “sudo apt-get 
-
-install…” in the command line.
+After the reboot open the LXTerminal. This will allow you to install various programs using  “sudo apt-get install…” in the command line.
 
 <pre>
 An example would be to type: 
