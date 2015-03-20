@@ -1,6 +1,5 @@
 ===Getting Started===
 
-<pre>
 Start by connecting the Slice of Pi/O to the Raspberry Pi.
  There are more pins than needed for the Slice of Pi/O so connect it so that the edge of the Slice of Pi/O is aligned with the edge of the Raspberry Pi.
 Using the DVI-HDMI adaptor and the HDMI cable, connect the Raspberry Pi to the computer. 
@@ -9,21 +8,23 @@ Lastly connect it to the Power supply using the micro USB to USB cable and plug.
 When the Pi is connected to a power supply it will turn on. 
 The first thing that should come up will be a blue screen which has a grey box. This is a program called Raspi-Config. 
 Using the arrows go down to option 3.
- Then select “Desktop log in…”. 
+Then select “Desktop log in…”. 
 Once you have entered this select finish. It will ask you to reboot, select “Yes”.
-</pre>
+
 ===Software Install===
 
 Plug the flash drive into the Raspberry Pi. 
 
 Run the LXTerminal
-
+<pre>
 Into the command line type: cp /media.PIINTHESKY/setup-scripts/setup .
-
+</pre>
+<pre>
 Then type: chmod 755 ./setup
-
+</pre>
+<pre>
 Finally type: sudo ./setup
-
+</pre>
 This will run the script. 
 
 Once another command prompt appears in the terminal, reboot the computer.
@@ -32,9 +33,10 @@ After the reboot open the LXTerminal. This will allow you to install various pro
 
 install…” in the command line.
 
+<pre>
 An example would be to type: 
 “sudo apt-get install matplotlib”  (don’t type the quotations).
-
+</pre>
 
 
 
