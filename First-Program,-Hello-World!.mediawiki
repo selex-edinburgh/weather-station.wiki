@@ -14,7 +14,7 @@ Python 2.7.3 (default, Mar 18 2014, 05:13:23)
 Type "copyright", "credits" or "license()" for more information.
 >>>
 </pre>
-where you see ">>>" type print "Hello World!"
+where you see ">>>" type: print "Hello World!"
 <pre>
 >>> print "Hello World!"
 </pre>
