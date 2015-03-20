@@ -1,0 +1,24 @@
+===Introduction===
+
+Testing the system using simple programs. This program will display the output "Hello World!"
+
+===Instructions===
+
+Start by openning the program called IDLE on the desktop.
+This sometimes takes a little while and you may think nothings happening. 
+Check the CPU Usage Monitor if you want to check if the processor is doing what you asked of it.
+Once IDLE has been openned it should say 
+<pre>
+Python 2.7.3 (default, Mar 18 2014, 05:13:23)
+[GCC 4.6.3] on linux2
+Type "copyright", "credits" or "license()" for more information.
+>>>
+</pre>
+where you see ">>>" type print "Hello World!"
+<pre>
+>>> print "Hello World!"
+</pre>
+It should then display:
+<pre>
+Hello World!
+</pre>
